@@ -123,6 +123,7 @@ Sites offering many tools in one place.
 
 ### Counting & Analysis
 - [Toolfrnd Word Counter](https://toolfrnd.com/tools/word-counter) - Words, characters, sentences, reading time.
+- [Text Tool Shed](https://texttoolshed.com/) - Count words, check readability, compare drafts and clean pasted text directly in the browser.
 
 ### Conversion & Formatting
 - [Toolfrnd Case Converter](https://toolfrnd.com/tools/case-converter) - UPPER, lower, camelCase, snake_case, kebab-case.
