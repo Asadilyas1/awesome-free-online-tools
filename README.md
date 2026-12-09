@@ -41,6 +41,7 @@ This list only includes tools that:
 
 Sites offering many tools in one place.
 
+- [Device Tool Shed](https://devicetoolshed.com/) - Free browser tests for keyboards, webcams, microphones, monitors and gamepads.
 - **[Toolfrnd](https://toolfrnd.com)** - 35+ free browser-based tools: calculators, converters, developer utilities, PDF, image and text tools. No signup, no tracking. Vanilla JS, open source. [[Source](https://github.com/Asadilyas1/toolfrnd)]
 - [RapidTables](https://www.rapidtables.com) - Massive collection of calculators, converters, and reference tables. Established 2010s.
 - [Calculator.net](https://www.calculator.net) - Over 200 calculators covering math, finance, fitness, and health.
