@@ -112,6 +112,7 @@ Sites offering many tools in one place.
 - [Toolfrnd Image Compressor](https://toolfrnd.com/tools/image-compressor) - Shrink JPG/PNG/WebP without quality loss.
 - [Toolfrnd Image Resizer](https://toolfrnd.com/tools/image-resizer) - Change dimensions for web and social media.
 - [Squoosh](https://squoosh.app) - Google's advanced image compressor with multiple formats.
+- [Photo Tool Shed](https://phototoolshed.com/image-compressor/) - Compress JPEG, PNG and WebP in the browser, with quality or target-size controls.
 - [TinyPNG](https://tinypng.com) - Smart lossy compression (server-based but no signup for basic).
 
 ### Generators
