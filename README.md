@@ -100,6 +100,7 @@ Sites offering many tools in one place.
 
 ## PDF Tools
 
+- [Doc Tool Shed](https://doctoolshed.com/) - Generate Word and PDF documents locally from fill-in templates.
 - [Toolfrnd JPG to PDF](https://toolfrnd.com/tools/jpg-to-pdf) - Combine JPG/PNG/WebP into single PDF.
 - [Toolfrnd PDF to JPG](https://toolfrnd.com/tools/pdf-to-jpg) - Extract each PDF page as JPG.
 - [Sejda](https://www.sejda.com) - Browser-based PDF editing (free with daily limits).
