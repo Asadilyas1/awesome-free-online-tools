@@ -147,6 +147,7 @@ Sites offering many tools in one place.
 
 ## Finance Calculators
 
+- [Seller Tool Shed Profit Margin Calculator](https://sellertoolshed.com/profit-margin-calculator/) - Calculates gross profit, margin and markup from unit cost and selling price.
 - [Toolfrnd Loan EMI](https://toolfrnd.com/tools/loan-calculator) - Home, car, personal loan EMI.
 - [Toolfrnd SIP Calculator](https://toolfrnd.com/tools/sip-calculator) - Mutual fund SIP returns.
 - [Toolfrnd Compound Interest](https://toolfrnd.com/tools/compound-interest) - Investment growth projections.
