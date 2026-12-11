@@ -115,6 +115,7 @@ Sites offering many tools in one place.
 - [TinyPNG](https://tinypng.com) - Smart lossy compression (server-based but no signup for basic).
 
 ### Generators
+- [QR Code Shed](https://qrcodeshed.com/) - Create static QR codes and export a CSV batch as PNG or SVG.
 - [Toolfrnd QR Code Generator](https://toolfrnd.com/tools/qr-generator) - Text/URL to scannable QR code.
 - [Toolfrnd YouTube Thumbnail Downloader](https://toolfrnd.com/tools/youtube-thumbnail) - HD/SD/HQ thumbnails from any URL.
 - [QR Code Monkey](https://www.qrcode-monkey.com) - QR codes with logos and custom colors.
