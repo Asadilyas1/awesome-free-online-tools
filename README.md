@@ -49,6 +49,7 @@ Sites offering many tools in one place.
 - [GigaCalculator](https://www.gigacalculator.com) - Niche calculators including health, finance, statistics, and engineering.
 - [Toolsace](https://www.toolsace.io) - 500+ calculators, converters, and PDF utilities.
 - [Toolfyra](https://toolfyra.com) - 700+ browser-based tools with privacy focus.
+- [AutoCat](https://autocatsol.com/easy/) - 12 free Solana token-check and developer tools on one page: no signup, no wallet, no uploads; each card is one finished job.
 
 ## Calculators
 
