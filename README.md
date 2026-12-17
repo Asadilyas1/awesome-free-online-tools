@@ -68,6 +68,7 @@ Sites offering many tools in one place.
 - [Toolfrnd Loan EMI Calculator](https://toolfrnd.com/tools/loan-calculator) - Monthly payments + full amortization.
 - [Toolfrnd SIP Calculator](https://toolfrnd.com/tools/sip-calculator) - Mutual fund SIP maturity.
 - [Toolfrnd Compound Interest](https://toolfrnd.com/tools/compound-interest) - Daily, monthly, or yearly compounding.
+- [Thewealthoraa Finance Tools](https://thewealthoraa.com/tools/) - Client-side finance calculators and live US market movers.
 
 ## Developer Tools
 
