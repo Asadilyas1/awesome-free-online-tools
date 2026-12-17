@@ -47,6 +47,7 @@ Sites offering many tools in one place.
 - [OmniCalculator](https://www.omnicalculator.com) - 3,900+ specialized calculators across science, finance, and life math.
 - [CalculatorSoup](https://www.calculatorsoup.com) - Math, finance, and science calculators with detailed explanations.
 - [GigaCalculator](https://www.gigacalculator.com) - Niche calculators including health, finance, statistics, and engineering.
+- [NOVIP](https://novip.site) - 102 free campus tools (PDF, ID-photo, exam-score calc). Chinese UI.
 - [Toolsace](https://www.toolsace.io) - 500+ calculators, converters, and PDF utilities.
 - [Toolfyra](https://toolfyra.com) - 700+ browser-based tools with privacy focus.
 
