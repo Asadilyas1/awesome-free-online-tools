@@ -84,6 +84,7 @@ Sites offering many tools in one place.
 - [Toolfrnd Regex Tester](https://toolfrnd.com/tools/regex-tester) - Live JavaScript regex with capture groups.
 - [JSONLint](https://jsonlint.com) - Classic JSON validator.
 - [Regexr](https://regexr.com) - Advanced regex playground with explanations.
+- [FreeWebApp Crontab Generator](https://freewebapp.pages.dev/crontab-generator) - Build and explain cron expressions in your browser.
 
 ### Design
 - [Toolfrnd CSS Gradient Generator](https://toolfrnd.com/tools/css-gradient) - Linear, radial, conic gradients with live preview.
