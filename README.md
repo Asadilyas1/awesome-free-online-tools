@@ -111,6 +111,7 @@ Sites offering many tools in one place.
 ### Compression & Resizing
 - [Toolfrnd Image Compressor](https://toolfrnd.com/tools/image-compressor) - Shrink JPG/PNG/WebP without quality loss.
 - [Toolfrnd Image Resizer](https://toolfrnd.com/tools/image-resizer) - Change dimensions for web and social media.
+- [SnapShrink](https://snapshrink-tools.pages.dev) - 210 free browser-only image tools: compress, convert, resize and strip EXIF.
 - [Squoosh](https://squoosh.app) - Google's advanced image compressor with multiple formats.
 - [TinyPNG](https://tinypng.com) - Smart lossy compression (server-based but no signup for basic).
 
