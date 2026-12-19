@@ -60,6 +60,7 @@ Sites offering many tools in one place.
 - [Toolfrnd Tip Calculator](https://toolfrnd.com/tools/tip-calculator) - Tip + bill split with US/UK/EU standards.
 
 ### Health & Fitness
+- [Japanese Tea Caffeine Calculator](https://www.prefecturestea.com/japanese-tea-caffeine-calculator) - Daily tea and coffee caffeine estimator backed by verified open data.
 - [Toolfrnd BMI Calculator](https://toolfrnd.com/tools/bmi-calculator) - WHO BMI bands with explanations.
 - [Toolfrnd Calorie Calculator](https://toolfrnd.com/tools/calorie-calculator) - BMR and TDEE using Mifflin-St Jeor formula.
 - [Toolfrnd Water Intake](https://toolfrnd.com/tools/water-intake) - Daily hydration needs by weight.
