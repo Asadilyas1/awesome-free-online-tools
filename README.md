@@ -114,6 +114,8 @@ Sites offering many tools in one place.
 - [Squoosh](https://squoosh.app) - Google's advanced image compressor with multiple formats.
 - [TinyPNG](https://tinypng.com) - Smart lossy compression (server-based but no signup for basic).
 
+- [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally.
+
 ### Generators
 - [Toolfrnd QR Code Generator](https://toolfrnd.com/tools/qr-generator) - Text/URL to scannable QR code.
 - [Toolfrnd YouTube Thumbnail Downloader](https://toolfrnd.com/tools/youtube-thumbnail) - HD/SD/HQ thumbnails from any URL.
