@@ -155,6 +155,7 @@ Sites offering many tools in one place.
 ## Design Tools
 
 - [Toolfrnd CSS Gradient](https://toolfrnd.com/tools/css-gradient) - Linear, radial, conic gradients.
+- [CarveRelief PNG Bit Depth Checker](https://carverelief.com/tools/16-bit-depth-map-checker) - Check bit depth and distinct gray levels in a PNG height map locally.
 - [Coolors](https://coolors.co) - Color palette generator.
 - [UI Gradients](https://uigradients.com) - Gradient library.
 - [Tailwind Shades](https://www.tailwindshades.com) - Generate Tailwind color shades.
