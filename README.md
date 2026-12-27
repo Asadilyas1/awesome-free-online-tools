@@ -122,6 +122,7 @@ Sites offering many tools in one place.
 ## Text Tools
 
 ### Counting & Analysis
+- [Sofia Instagram Character Counter](https://www.sofia-post.com/en/tools/character-counter/instagram) - Check draft captions against the Instagram character limit.
 - [Toolfrnd Word Counter](https://toolfrnd.com/tools/word-counter) - Words, characters, sentences, reading time.
 
 ### Conversion & Formatting
