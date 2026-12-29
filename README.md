@@ -151,6 +151,7 @@ Sites offering many tools in one place.
 - [Toolfrnd SIP Calculator](https://toolfrnd.com/tools/sip-calculator) - Mutual fund SIP returns.
 - [Toolfrnd Compound Interest](https://toolfrnd.com/tools/compound-interest) - Investment growth projections.
 - [Toolfrnd Discount Calculator](https://toolfrnd.com/tools/discount-calculator) - Sale price calculations.
+- [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) - Whatnot seller fees, payout and break-even price.
 
 ## Design Tools
 
