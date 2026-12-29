@@ -53,6 +53,7 @@ Sites offering many tools in one place.
 ## Calculators
 
 ### General
+- [GradeCalculator.top](https://gradecalculator.top/) - Calculate weighted course grades and final exam targets without an account.
 - [Toolfrnd Percentage Calculator](https://toolfrnd.com/tools/percentage-calculator) - Solve every common percentage problem.
 - [Toolfrnd Age Calculator](https://toolfrnd.com/tools/age-calculator) - Exact age in years, months, days, hours.
 - [Toolfrnd Date Difference](https://toolfrnd.com/tools/date-difference) - Count days between any two dates.
