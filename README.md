@@ -78,6 +78,7 @@ Sites offering many tools in one place.
 - [JWT.io](https://jwt.io) - Classic JWT decoder with signature verification.
 
 ### Data Tools
+- [BestJSON](https://bestjson.com/) - Format and validate JSON locally without signup.
 - [Toolfrnd JSON Formatter](https://toolfrnd.com/tools/json-formatter) - Beautify, minify, and validate JSON.
 - [Toolfrnd UUID Generator](https://toolfrnd.com/tools/uuid-generator) - v4 and v1 UUIDs in bulk.
 - [Toolfrnd Timestamp Converter](https://toolfrnd.com/tools/timestamp-converter) - Unix epoch to date and back.
